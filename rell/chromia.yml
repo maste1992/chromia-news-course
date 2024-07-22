@@ -1,0 +1,49 @@
+blockchains:
+  newschain_ch1:
+    module: news_feed_ch1
+    test:
+      modules:
+        - news_feed_ch1.test
+  newschain_ch2:
+    module: news_feed_ch2
+    test:
+      modules:
+        - news_feed_ch2.test
+  newschain_ch3:
+    module: news_feed_ch3
+    test:
+      modules:
+        - news_feed_ch3.test
+  newschain_ch4:
+    module: news_feed_ch4.development
+    test:
+      modules:
+        - news_feed_ch4.test
+  newschain_ch5:
+    module: news_feed_ch5.main
+    moduleArgs:
+      lib.ft4.core.auth:
+        evm_signatures_authorized_operations:
+          - register_user
+    test:
+      modules:
+        - news_feed_ch5.test
+        - news_feed_ch5.registration.test
+compile:
+  rellVersion: 0.13.5
+database:
+  schema: schema_newschain
+deployments:
+  testnet:
+    brid: x"A7FBCA6FE0B3DF8320876C4A00247A27EE86405D027F9FDFDCBF6A088392889D"
+    url: https://testnet4.chromia.dev:7740
+    container: 9f7d3b3cd0f91c1aab4a5ea78d5a604fd2e803097d7d4a64d09dd9707a5054a2
+    chains:
+      newschain_ch5: x"14F4C4ABC2F10950F960C27168146D3BB6D3567D20D8E407B32EDA8E43CBC7F1"
+libs:
+  ft4:
+    registry: https://bitbucket.org/chromawallet/ft3-lib
+    path: rell/src/lib/ft4
+    tagOrBranch: v0.8.0r
+    rid: x"B6AE6AC82AC735BFB9E4E412FFB76BF95380E94F371F5F6A14E71A3AA7D5FEF6"
+    insecure: false

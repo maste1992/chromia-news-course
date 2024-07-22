@@ -1,0 +1,4 @@
+module;
+
+import news_feed_ch5.main;
+import news_feed_ch5.test.test_operations.*;
