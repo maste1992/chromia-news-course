@@ -10,7 +10,7 @@ blockchains:
         - news_feed_ch5.test
         - news_feed_ch5.registration.test
 compile:
-  rellVersion: 0.13.5
+  rellVersion: 0.13.14
 database:
   schema: schema_newschain
 deployments:
@@ -22,8 +22,15 @@ deployments:
       newschain_ch5: x"14F4C4ABC2F10950F960C27168146D3BB6D3567D20D8E407B32EDA8E43CBC7F1"
 libs:
   ft4:
-    registry: https://bitbucket.org/chromawallet/ft3-lib
+    registry: https://gitlab.com/chromaway/ft4-lib.git
     path: rell/src/lib/ft4
-    tagOrBranch: v0.8.0r
-    rid: x"B6AE6AC82AC735BFB9E4E412FFB76BF95380E94F371F5F6A14E71A3AA7D5FEF6"
+    tagOrBranch: v1.1.0r
+    rid: x"FEEB0633698E7650D29DCCFE2996AD57CDC70AA3BDF770365C3D442D9DFC2A5E"
     insecure: false
+  iccf:
+    registry: https://gitlab.com/chromaway/core/directory-chain
+    path: src/iccf
+    tagOrBranch: 1.32.2
+    rid: x"1D567580C717B91D2F188A4D786DB1D41501086B155A68303661D25364314A4D"
+    insecure: false
+
