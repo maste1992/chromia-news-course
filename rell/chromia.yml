@@ -5,21 +5,17 @@ blockchains:
       lib.ft4.core.auth:
         evm_signatures_authorized_operations:
           - register_user
+      lib.ft4.core.admin:
+          admin_pubkey: "0359A8F2CE1BEF95F583169B7DF053AA227A93B2652B0A9C22975FEED638032610"
     test:
       modules:
-        - news_feed_ch5.test
-        - news_feed_ch5.registration.test
+        - news_feed.test
+        - news_feed.registration.test
 compile:
   rellVersion: 0.13.14
 database:
   schema: schema_newschain
-deployments:
-  testnet:
-    brid: x"A7FBCA6FE0B3DF8320876C4A00247A27EE86405D027F9FDFDCBF6A088392889D"
-    url: https://testnet4.chromia.dev:7740
-    container: 9f7d3b3cd0f91c1aab4a5ea78d5a604fd2e803097d7d4a64d09dd9707a5054a2
-    chains:
-      newschain_ch5: x"14F4C4ABC2F10950F960C27168146D3BB6D3567D20D8E407B32EDA8E43CBC7F1"
+
 libs:
   ft4:
     registry: https://gitlab.com/chromaway/ft4-lib.git
