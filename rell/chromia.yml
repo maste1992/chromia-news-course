@@ -1,6 +1,6 @@
 blockchains:
   newschain:
-    module: news_feed
+    module: main
     moduleArgs:
       lib.ft4.core.auth:
         evm_signatures_authorized_operations:
@@ -9,8 +9,8 @@ blockchains:
           admin_pubkey: "0359A8F2CE1BEF95F583169B7DF053AA227A93B2652B0A9C22975FEED638032610"
     test:
       modules:
-        - news_feed.test
-        - news_feed.registration.test
+        - test
+        - registration.test
 compile:
   rellVersion: 0.13.14
 database:

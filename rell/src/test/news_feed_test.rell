@@ -16,7 +16,7 @@ function test_create_entities() {
         .op(create_user("Alice", alice))
         .op(create_user("Bob", bob))
         .run();
-    assert_equals(user @ { } (@sum 1), 2);
+    assert_equals(user @ { } ( @sum 1 ), 2);
     rell.test.tx()
         .op(ft_auth_operation_for(alice))
         .op(follow_user(bob))
@@ -25,14 +25,14 @@ function test_create_entities() {
         .sign(alice_kp)
         .run();
     assert_true(is_following(alice, bob));
-    assert_equals(follower @ { } (@sum 1), 1);
-    assert_equals(post @ { } (@sum 1), 1);
+    assert_equals(follower @ { } ( @sum 1 ), 1);
+    assert_equals(post @ { } ( @sum 1 ), 1);
     rell.test.tx()
         .op(ft_auth_operation_for(alice))
         .op(unfollow_user(bob))
         .sign(alice_kp)
         .run();
-    assert_equals(follower @ { } (@sum 1), 0);
+    assert_equals(follower @ { } ( @sum 1 ), 0);
 }
 
 function test_user_name() {
@@ -43,10 +43,10 @@ function test_user_name() {
     val users_result = get_users(0, 20);
     assert_equals(users_result.pointer, 1);
     assert_equals(users_result.users.size(), 1);
-    assert_true(users_result.users @* {} (.name).contains("Alice#02466"));
+    assert_true(users_result.users @* { } ( .name ).contains("Alice#02466"));
 }
 
-function test_follower_calculation() { 
+function test_follower_calculation() {
     rell.test.tx()
         .op(create_user("Alice", alice))
         .op(create_user("Bob", bob))

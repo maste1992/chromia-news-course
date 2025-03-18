@@ -1,6 +1,7 @@
 @test module;
 
-import ^^.*;
+import registration. { register_user };
+import news_feed. { make_post, user, post };
 import lib.ft4.accounts. { single_sig_auth_descriptor };
 import lib.ft4.auth. { evm_signatures };
 import lib.ft4.core.accounts.strategies.open. { ras_open };
