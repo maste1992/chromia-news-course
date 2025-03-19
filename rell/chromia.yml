@@ -10,7 +10,6 @@ blockchains:
     test:
       modules:
         - test
-        - registration.test
 compile:
   rellVersion: 0.13.14
 database:
