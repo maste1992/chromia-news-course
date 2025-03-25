@@ -68,16 +68,20 @@ Blockchain has been started: ValidatorBlockchainProcess:RUNNING, blockchain RID:
 
 ### 6. Frontend setup
 
+In another terminal navigate to the frontend project:
+```bash
+cd ../frontend
+```
+
 Setup the client application:
 
 ```bash
-cd ../frontend
 npm install
 ```
 
 ### 7. Configure client
 
-Open rename `.env.example` into `.env` file.
+Rename `.env.example` into `.env` file.
 
 ### 8. Run the client
 
