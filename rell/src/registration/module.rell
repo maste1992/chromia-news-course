@@ -1,6 +1,6 @@
 module;
 
-import ^.news_feed.*;
+import ^.news_feed.{ user, follower };
 import lib.ft4.accounts.strategies.open;
 import lib.ft4.accounts.strategies. { register_account };
 

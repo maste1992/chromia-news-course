@@ -1,7 +1,6 @@
 module;
 
-import ^.news_feed.*;
-import ^.registration.*;
+import news_feed.*;
+import registration.*;
 
 query list_accounts() = account @* { } ( $.to_struct() );
-
