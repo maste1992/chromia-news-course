@@ -11,10 +11,10 @@ blockchains:
       modules:
         - test
 compile:
-  rellVersion: 0.13.14
+  rellVersion: 0.14.9
 database:
   schema: schema_newschain
-
+  
 libs:
   ft4:
     registry: https://gitlab.com/chromaway/ft4-lib.git
